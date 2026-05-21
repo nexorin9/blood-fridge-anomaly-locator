@@ -1,0 +1,1 @@
+"""Tests package for blood fridge anomaly locator."""

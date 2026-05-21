@@ -1,0 +1,162 @@
+[
+  {
+    "bag_id": "BB0001",
+    "blood_type": "AB",
+    "rh_factor": "+",
+    "collection_time": "2026-05-14T22:44:17.072725",
+    "fridge_id": 2,
+    "position": "3-3-5"
+  },
+  {
+    "bag_id": "BB0002",
+    "blood_type": "O",
+    "rh_factor": "+",
+    "collection_time": "2026-05-12T02:44:17.072725",
+    "fridge_id": 1,
+    "position": "4-2-4"
+  },
+  {
+    "bag_id": "BB0003",
+    "blood_type": "B",
+    "rh_factor": "+",
+    "collection_time": "2026-05-14T00:44:17.072725",
+    "fridge_id": 3,
+    "position": "2-3-3"
+  },
+  {
+    "bag_id": "BB0004",
+    "blood_type": "O",
+    "rh_factor": "+",
+    "collection_time": "2026-05-13T15:44:17.072725",
+    "fridge_id": 3,
+    "position": "1-1-3"
+  },
+  {
+    "bag_id": "BB0005",
+    "blood_type": "AB",
+    "rh_factor": "+",
+    "collection_time": "2026-05-19T20:44:17.072725",
+    "fridge_id": 4,
+    "position": "1-3-3"
+  },
+  {
+    "bag_id": "BB0006",
+    "blood_type": "AB",
+    "rh_factor": "-",
+    "collection_time": "2026-05-10T05:44:17.072725",
+    "fridge_id": 1,
+    "position": "2-1-3"
+  },
+  {
+    "bag_id": "BB0007",
+    "blood_type": "O",
+    "rh_factor": "+",
+    "collection_time": "2026-05-10T04:44:17.072725",
+    "fridge_id": 3,
+    "position": "1-3-4"
+  },
+  {
+    "bag_id": "BB0008",
+    "blood_type": "O",
+    "rh_factor": "+",
+    "collection_time": "2026-05-16T12:44:17.072725",
+    "fridge_id": 3,
+    "position": "4-3-2"
+  },
+  {
+    "bag_id": "BB0009",
+    "blood_type": "B",
+    "rh_factor": "+",
+    "collection_time": "2026-05-15T20:44:17.072725",
+    "fridge_id": 1,
+    "position": "1-2-1"
+  },
+  {
+    "bag_id": "BB0010",
+    "blood_type": "O",
+    "rh_factor": "-",
+    "collection_time": "2026-05-18T09:44:17.072725",
+    "fridge_id": 4,
+    "position": "1-3-4"
+  },
+  {
+    "bag_id": "BB0011",
+    "blood_type": "B",
+    "rh_factor": "-",
+    "collection_time": "2026-05-15T20:44:17.074731",
+    "fridge_id": 1,
+    "position": "4-3-3"
+  },
+  {
+    "bag_id": "BB0012",
+    "blood_type": "AB",
+    "rh_factor": "-",
+    "collection_time": "2026-05-20T00:44:17.074731",
+    "fridge_id": 2,
+    "position": "4-2-1"
+  },
+  {
+    "bag_id": "BB0013",
+    "blood_type": "O",
+    "rh_factor": "-",
+    "collection_time": "2026-05-17T21:44:17.074731",
+    "fridge_id": 1,
+    "position": "3-3-3"
+  },
+  {
+    "bag_id": "BB0014",
+    "blood_type": "AB",
+    "rh_factor": "+",
+    "collection_time": "2026-05-14T08:44:17.074731",
+    "fridge_id": 4,
+    "position": "3-2-5"
+  },
+  {
+    "bag_id": "BB0015",
+    "blood_type": "AB",
+    "rh_factor": "+",
+    "collection_time": "2026-05-11T06:44:17.074731",
+    "fridge_id": 2,
+    "position": "4-2-6"
+  },
+  {
+    "bag_id": "BB0016",
+    "blood_type": "A",
+    "rh_factor": "+",
+    "collection_time": "2026-05-18T20:44:17.074731",
+    "fridge_id": 1,
+    "position": "4-1-5"
+  },
+  {
+    "bag_id": "BB0017",
+    "blood_type": "AB",
+    "rh_factor": "+",
+    "collection_time": "2026-05-12T20:44:17.074731",
+    "fridge_id": 3,
+    "position": "2-3-1"
+  },
+  {
+    "bag_id": "BB0018",
+    "blood_type": "AB",
+    "rh_factor": "+",
+    "collection_time": "2026-05-14T09:44:17.074731",
+    "fridge_id": 4,
+    "position": "4-2-4"
+  },
+  {
+    "bag_id": "BB0019",
+    "blood_type": "O",
+    "rh_factor": "+",
+    "collection_time": "2026-05-13T12:44:17.074731",
+    "fridge_id": 2,
+    "position": "4-2-2"
+  },
+  {
+    "bag_id": "BB0020",
+    "blood_type": "B",
+    "rh_factor": "+",
+    "collection_time": "2026-05-20T01:44:17.074731",
+    "fridge_id": 2,
+    "position": "3-3-4"
+  }
+]

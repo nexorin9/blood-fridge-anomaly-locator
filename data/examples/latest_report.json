@@ -1,0 +1,36 @@
+{
+  "header": {
+    "report_id": "RPT-20260521234417",
+    "generated_at": "2026-05-21T23:44:17.108424",
+    "system_status": "alert"
+  },
+  "alert_summary": {
+    "total_fridges": 4,
+    "normal_count": 3,
+    "attention_count": 0,
+    "warning_count": 0,
+    "danger_count": 1
+  },
+  "posterior_results": [
+    {
+      "bag_id": "BB0020",
+      "fridge_id": 2,
+      "posterior_prob": 0.15,
+      "risk_level": "medium"
+    },
+    {
+      "bag_id": "BB0001",
+      "fridge_id": 1,
+      "posterior_prob": 0.08,
+      "risk_level": "low"
+    }
+  ],
+  "raw_data": {
+    "fridge_alerts": {
+      "1": "normal",
+      "2": "danger",
+      "3": "normal",
+      "4": "normal"
+    }
+  }
+}

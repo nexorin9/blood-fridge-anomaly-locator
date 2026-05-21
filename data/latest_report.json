@@ -1,0 +1,159 @@
+{
+  "timestamp": "2026-05-21T23:12:09.367058",
+  "cycle_number": 14,
+  "with_anomaly": true,
+  "ground_truth": {
+    "BB0011": 2
+  },
+  "misplaced_bag_ids": [
+    "BB0011"
+  ],
+  "alerts": [
+    {
+      "fridge_id": 2,
+      "alert_level": "danger",
+      "current_ewma": 8.143,
+      "deviation_sigma": 7.42,
+      "control_limits": {
+        "lcl": 3.307,
+        "cl": 4.01,
+        "ucl": 4.712
+      },
+      "drift_direction": "stable",
+      "consecutive_count": 1,
+      "avg_drift_rate_per_hour": 0.0,
+      "recommendation": "温度异常！立即检查冰箱，建议转存血袋"
+    }
+  ],
+  "localizations": [
+    {
+      "bag_id": "BB0010",
+      "fridge_id": 2,
+      "posterior_prob": 0.1377,
+      "risk_level": "low"
+    },
+    {
+      "bag_id": "BB0011",
+      "fridge_id": 2,
+      "posterior_prob": 0.1377,
+      "risk_level": "low"
+    },
+    {
+      "bag_id": "BB0013",
+      "fridge_id": 2,
+      "posterior_prob": 0.1377,
+      "risk_level": "low"
+    },
+    {
+      "bag_id": "BB0018",
+      "fridge_id": 2,
+      "posterior_prob": 0.1377,
+      "risk_level": "low"
+    },
+    {
+      "bag_id": "BB0021",
+      "fridge_id": 2,
+      "posterior_prob": 0.1377,
+      "risk_level": "low"
+    },
+    {
+      "bag_id": "BB0029",
+      "fridge_id": 2,
+      "posterior_prob": 0.1377,
+      "risk_level": "low"
+    },
+    {
+      "bag_id": "BB0001",
+      "fridge_id": 1,
+      "posterior_prob": 0.0087,
+      "risk_level": "low"
+    },
+    {
+      "bag_id": "BB0008",
+      "fridge_id": 1,
+      "posterior_prob": 0.0087,
+      "risk_level": "low"
+    },
+    {
+      "bag_id": "BB0009",
+      "fridge_id": 6,
+      "posterior_prob": 0.0087,
+      "risk_level": "low"
+    },
+    {
+      "bag_id": "BB0014",
+      "fridge_id": 6,
+      "posterior_prob": 0.0087,
+      "risk_level": "low"
+    }
+  ],
+  "suggestion": "## 紧急调拨建议\n\n### 一、异常摘要\n检测到冰箱温度严重异常，当前处于危险级别，需要立即处理。\n\n### 二、可疑血袋分析\n建议立即核查以下操作：\n1. **检查冰箱门是否关严**\n2. **确认血袋放置位置是否正确**\n3. **检查冰箱制冷系统是否正常运行**\n\n### 三、调拨建议\n**紧急程度：立即处理**\n\n建议将以下血袋转存至正常冰箱：\n- 后验概率 > 50% 的可疑血袋优先转存\n- 转存时使用专用保温箱，保持2-8°C\n\n### 四、注意事项\n- 转存过程不宜超过30分钟\n- 全程监控血袋温度\n- 做好转存记录\n\n### 五、建议操作时间\n**立即执行**，建议在1小时内完成核查和必要调拨。\n",
+  "fridge_summary": {
+    "1": {
+      "current_temp": 4.0,
+      "deviation_sigma": 0.02,
+      "control_status": "normal",
+      "alert_level": "normal",
+      "control_limits": {
+        "lcl": 3.35,
+        "cl": 3.99,
+        "ucl": 4.62
+      }
+    },
+    "2": {
+      "current_temp": 8.14,
+      "deviation_sigma": 7.42,
+      "control_status": "above_ucl",
+      "alert_level": "danger",
+      "control_limits": {
+        "lcl": 3.31,
+        "cl": 4.01,
+        "ucl": 4.71
+      }
+    },
+    "3": {
+      "current_temp": 3.91,
+      "deviation_sigma": -0.17,
+      "control_status": "normal",
+      "alert_level": "normal",
+      "control_limits": {
+        "lcl": 3.37,
+        "cl": 4.0,
+        "ucl": 4.62
+      }
+    },
+    "4": {
+      "current_temp": 4.3,
+      "deviation_sigma": 0.66,
+      "control_status": "normal",
+      "alert_level": "normal",
+      "control_limits": {
+        "lcl": 3.36,
+        "cl": 3.98,
+        "ucl": 4.6
+      }
+    },
+    "5": {
+      "current_temp": 3.68,
+      "deviation_sigma": -0.63,
+      "control_status": "normal",
+      "alert_level": "normal",
+      "control_limits": {
+        "lcl": 3.37,
+        "cl": 4.0,
+        "ucl": 4.62
+      }
+    },
+    "6": {
+      "current_temp": 4.01,
+      "deviation_sigma": 0.0,
+      "control_status": "normal",
+      "alert_level": "normal",
+      "control_limits": {
+        "lcl": 3.37,
+        "cl": 4.0,
+        "ucl": 4.64
+      }
+    }
+  }
+}
